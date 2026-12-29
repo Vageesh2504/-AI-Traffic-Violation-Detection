@@ -262,12 +262,8 @@ This project is licensed under the MIT License.
 
 ## 📬 Contact
 
-**Himesh**  
+**Vageesh H L**  
 Final Year B.E. — Artificial Intelligence & Machine Learning  
 Jyothy Institute of Technology, Bangalore
 
-<div align="center">
 
-⭐ *If you found this project useful, consider giving it a star!* ⭐
-
-</div>
