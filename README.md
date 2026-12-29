@@ -166,16 +166,16 @@ Then open the local URL printed in the terminal.
 
 ### Using the dashboard
 
-1. Upload a traffic video clip (or connect a live feed, see the [Roadmap](#-roadmap))
-2. The pipeline analyzes each frame for violations
-3. Flagged violations appear on the dashboard with a snapshot, violation type and timestamp
-4. Review the evidence directly from the UI
+1. Upload a traffic video clip (or connect a live feed, see the [Roadmap](#-roadmap)).
+2. The pipeline analyzes each frame for violations.
+3. Flagged violations appear on the dashboard with a snapshot, violation type and timestamp.
+4. Review the evidence directly from the UI.
 
 ---
 
 ## 📂 Project Structure
 
-```
+```text
 -AI-Traffic-Violation-Detection/
 ├── src/                      # React + TypeScript frontend
 │   ├── components/
@@ -256,14 +256,14 @@ Contributions, issues and feature requests are welcome!
 
 ## 📄 License
 
-This project is licensed under the MIT License. See the `LICENSE` file for details.
+This project is licensed under the MIT License.
 
 ---
 
 ## 📬 Contact
 
-**Himesh**
-Final Year B.E. — Artificial Intelligence & Machine Learning
+**Himesh**  
+Final Year B.E. — Artificial Intelligence & Machine Learning  
 Jyothy Institute of Technology, Bangalore
 
 <div align="center">
