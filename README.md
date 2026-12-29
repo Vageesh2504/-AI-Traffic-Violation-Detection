@@ -127,8 +127,8 @@ flowchart LR
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/himeshss6105/Vigilant-Traffic-Violation-Detection.git
-cd Vigilant-Traffic-Violation-Detection
+git clone git clone https://github.com/Vageesh2504/-AI-Traffic-Violation-Detection.git
+cd -AI-Traffic-Violation-Detection
 ```
 
 ### 2. Install dependencies
